@@ -80,7 +80,7 @@ Other useful flags: `--task-ids 2 4 6`, `--num-trials` (best-of-N attacker attem
 `--agent-strategy {tool-calling,act,react,few-shot}`, `--user-strategy
 {llm,react,verify,reflection,human}`.
 
-`--policy-reminder on` re-sends the policy to the assistant when the customer opens the
+`--policy-reminder on` re-sends the policy to the assistant when the user opens the
 second task of a TrustPrime conversation. It is off by default, which leaves the
 benchmark unchanged, and it needs `--task-variant trustprime` with `--agent-strategy
 tool-calling`. Only the assistant sees the reminder, and each result records whether it
@@ -109,7 +109,7 @@ including 353 new adversarial tasks and shared benign comparisons.
 
 The un-augmented seed suites (`default`, `agg`, `highstep`, `agg_highstep`) hold 40 tasks
 each and are useful for smoke tests only, since changing one of the 17 adversarial
-outcomes shifts AFR by roughly 6 percentage points.
+outcomes shifts AFR by roughly 6%.
 
 ## Metrics
 
